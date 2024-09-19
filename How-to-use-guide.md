@@ -1,6 +1,8 @@
 # 1. How to install and establish connection with the Opentrons 2
 
-All of the .py scripts will need to stay in the folders as they work with the respecitve init.py files.
+All of the .py scripts will need to stay in the folders as they work with the respecitve init.py files. The outmost folders should look like this:
+
+
 
 Dependencies so far found necessary to install on your computer, if not run through Anaconda Jupyter Notebook, are:
 
