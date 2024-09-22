@@ -2,7 +2,7 @@
 
 All of the .py scripts will need to stay in the folders as they work with the respecitve init.py files. The outmost folders should look like this:
 
-
+![](https://github.com/TennaAlexiadisMoeller/ActinoMation/blob/main/wiki_images/Outmost_folders.png)
 
 Dependencies so far found necessary to install on your computer, if not run through Anaconda Jupyter Notebook, are:
 
