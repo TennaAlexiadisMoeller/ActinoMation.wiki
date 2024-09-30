@@ -30,3 +30,12 @@ Remove the "!" if in terminal.
 You can maneuvre through the notebook either by using the scroll-function on your mouse or by using the arrow keys. When you are in a notebook there are pictures, text and executable cells. The executable cells are recognisable byt the “In [ ]” next to it. 
 
 ![](https://github.com/TennaAlexiadisMoeller/ActinoMation/blob/main/wiki_images/executable.png)
+_Note: If there is a number in the squared bracket this means the cells has been run. The number indicates the what number cell that it is to be run in this notebook. Here it is the first cell that has been executed. If there is a * it means it is currently running or waiting for a prior cell to finish so it can run._
+
+Once you reach to such a cell, you can execute it in two ways. The easiest is by holding “Shift” and clicking “Enter”. You can also find “Cell -> Run Cells”. 
+
+All notebooks will have a number of executable cells with a “Initialization Cell” and a checked box in the upper right corner. This means they have been set to be executed once the document is loaded and the user does therefore not need to execute them themselves. 
+
+The first cell you meet in both notebooks where you have to act, is the one below:
+![](https://github.com/TennaAlexiadisMoeller/ActinoMation/blob/main/wiki_images/First_cell_large.png)
+
