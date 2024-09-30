@@ -1,5 +1,4 @@
-# 1. How to install and establish connection with the Opentrons 2
-
+# 1. How to install
 All of the .py scripts will need to stay in the folders as they work with the respecitve init.py files. The outmost folders should look like this:
 
 ![](https://github.com/TennaAlexiadisMoeller/ActinoMation/blob/main/wiki_images/Outmost_folders_large.png)
