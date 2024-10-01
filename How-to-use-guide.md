@@ -57,3 +57,5 @@ Here you will not need to execute the cell, but rather click the “Upload” bu
 **8.** Congratulations you should now have a .zip file of all necessary information.
 
 ![](https://github.com/TennaAlexiadisMoeller/ActinoMation/blob/main/wiki_images/zip_file_large.png)
+
+#3. How to add your protocol in the Opentrons GUI
