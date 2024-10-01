@@ -58,4 +58,21 @@ Here you will not need to execute the cell, but rather click the “Upload” bu
 
 ![](https://github.com/TennaAlexiadisMoeller/ActinoMation/blob/main/wiki_images/zip_file_large.png)
 
-#3. How to add your protocol in the Opentrons GUI
+# 3. How to add your protocol in the Opentrons GUI
+Once you have your .zip file you will need to move the .py protocol to the GUI on the robot.
+
+**1.** Ensure your file is on the computer attached to the robot.
+
+**2.** Locate the Opentrons software on the computer and make sure you are on the "protocols" tab.
+
+![](https://github.com/TennaAlexiadisMoeller/ActinoMation/blob/main/wiki_images/OT_import.png)
+
+**3.** Press "import" and either drag your protocol or press "Choose file".
+
+![](https://github.com/TennaAlexiadisMoeller/ActinoMation/blob/main/wiki_images/OT_choose_file.png)
+
+**4.** You can now press the three small dots at the corner of your protocol and choose "start setup". This will ask you to choose your robot and the GUI will guide you the rest of the way.
+
+![](https://github.com/TennaAlexiadisMoeller/ActinoMation/blob/main/wiki_images/OT_start_setup.png)
+
+Enjoy!
